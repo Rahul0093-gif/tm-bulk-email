@@ -709,7 +709,7 @@ export default function BulkEmailSender() {
                     />
                     <label
                       htmlFor="image-upload"
-                      className="file-label"
+                      className="image-file-label"
                     >
                       <Upload className="icon-sm" />
                       {isUploading ? 'Uploading...' : 'Choose Image'}
@@ -728,7 +728,7 @@ export default function BulkEmailSender() {
                     )}
                   </div>
                   {uploadedImage && (
-                    <div className="mt-3 p-4 bg-white rounded-xl border-2 border-yellow-200">
+                    <div className="mt-3 p-4 bg-white rounded-xl border-2 border-purple-200">
                       <img
                         src={uploadedImage}
                         alt="Preview"
