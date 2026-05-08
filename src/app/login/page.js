@@ -28,7 +28,7 @@ export default function LoginPage() {
     }
 
     // Check credentials
-    if (credentials.username === 'Bunny' && credentials.password === 'R@dh@123#') {
+    if (credentials.username === 'tm' && credentials.password === 'tm@123#') {
       // Set session cookie (expires when browser closes)
       document.cookie = 'isLoggedIn=true; path=/; secure; samesite=strict';
       
